@@ -67,6 +67,4 @@ cp .env.local.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
 > Note: The deterministic CAD, 2D artwork, 3D mockup, and offline chat fallback still run if `GROQ_API_KEY` is omitted, while full conversational parsing and LLM-written spec reports require a valid Groq key.
